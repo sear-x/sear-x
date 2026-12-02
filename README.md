@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="sear-x — Native Windows utilities, zero-dependency WebGL 2 graphics, and hardware-adjacent tools" src="assets/header-light.svg" width="100%">
+  <img alt="sear-x — Native Windows utilities, zero-dependency WebGL 2 graphics, and desktop tools" src="assets/header-light.svg" width="100%">
 </picture>
 
 ### Selected Work
