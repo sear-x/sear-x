@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 168" width="1200" height="168" role="img" aria-label="sear-x — Native Windows utilities, zero-dependency WebGL 2 graphics, and hardware-adjacent tools">
+  <defs>
+    <linearGradient id="causticLineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0D11" stop-opacity="0.22" />
+      <stop offset="35%" stop-color="#1F5EFF" stop-opacity="0.75" />
+      <stop offset="55%" stop-color="#C48B3B" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#0B0D11" stop-opacity="0.08" />
+    </linearGradient>
+    <radialGradient id="glintL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1F5EFF" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#C48B3B" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1F5EFF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Minimalist transparent horizon (no outer box border) -->
+  <!-- Subtle optical focal mark -->
+  <g transform="translate(8, 22)">
+    <circle cx="48" cy="48" r="44" fill="url(#glintL)" />
+    <circle cx="48" cy="48" r="34" fill="none" stroke="#0B0D11" stroke-opacity="0.18" stroke-width="1.2" />
+    <circle cx="48" cy="48" r="22" fill="none" stroke="#1F5EFF" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 4" />
+    <line x1="20" y1="20" x2="76" y2="76" stroke="#0B0D11" stroke-width="4.2" stroke-linecap="round" />
+    <line x1="76" y1="20" x2="20" y2="76" stroke="#0B0D11" stroke-width="4.2" stroke-linecap="round" />
+    <circle cx="48" cy="48" r="5.5" fill="#FFFFFF" stroke="#1F5EFF" stroke-width="2.5" />
+    <circle cx="67" cy="29" r="2.6" fill="#C48B3B" />
+  </g>
+
+  <!-- Wordmark + crisp descriptor -->
+  <text x="128" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-2.2" fill="#0B0D11">sear-x</text>
+  <text x="130" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#57606A">Native Windows utilities · Zero-dependency WebGL 2 · Hardware-adjacent tools</text>
+
+  <!-- Right-aligned minimal optical metadata -->
+  <text x="1192" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.2" fill="#57606A">C++ · TYPESCRIPT · C# · GLSL</text>
+  <text x="1192" y="90" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#1F5EFF">sear-x.github.io ↗</text>
+
+  <!-- Tapered spectral hairline -->
+  <rect x="8" y="142" width="1184" height="1.5" fill="url(#causticLineL)" />
+</svg>
